@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 1 0 0;
+    --foreground: 0.18 0.02 250;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.02 250;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.02 250;
+    --primary: 0.45 0.18 25;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.97 0.005 220;
+    --secondary-foreground: 0.18 0.02 250;
+    --muted: 0.97 0.005 220;
+    --muted-foreground: 0.55 0.01 250;
+    --accent: 0.97 0.005 220;
+    --accent-foreground: 0.18 0.02 250;
+    --destructive: 0.45 0.18 25;
+    --destructive-foreground: 1 0 0;
+    --border: 0.92 0.005 220;
+    --input: 0.92 0.005 220;
+    --ring: 0.45 0.18 25;
+    --chart-1: 0.45 0.18 25;
+    --chart-2: 0.72 0.08 220;
+    --chart-3: 0.78 0.16 75;
+    --chart-4: 0.37 0.09 135;
+    --chart-5: 0.25 0.04 220;
+    --sidebar: 0.25 0.04 220;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.45 0.18 25;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.3 0.04 220;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.32 0.04 220;
+    --sidebar-ring: 0.72 0.08 220;
+
+    /* Brand custom tokens */
+    --brand-red: 0.45 0.18 25;
+    --brand-blue: 0.72 0.08 220;
+    --brand-yellow: 0.78 0.16 75;
+    --brand-green: 0.37 0.09 135;
+    --brand-dark: 0.25 0.04 220;
+    --brand-gray: 0.97 0.005 220;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Lato", sans-serif;
+  }
+}
